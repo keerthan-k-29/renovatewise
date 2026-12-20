@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>RenovateWise | House renovation planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <section class="landing-screen" id="landingScreen">
+    <header class="landing-nav">
+      <a class="landing-brand" href="#home" aria-label="RenovateWise home"><span class="landing-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 19 20 6l15 13M10 17v17h20V17M16 34V23h8v11"/></svg></span><span>Renovate<span>Wise</span></span></a>
+      <nav><a href="#approach">About</a><a href="#features">What it does</a><a href="#steps">How it works</a><a href="mailto:hello@renovatewise.local">Contact</a><button type="button" class="landing-nav-cta" data-open-auth>Sign in <span>↗</span></button></nav>
+    </header>
+    <main class="landing-hero" id="home">
+      <div class="photo-tile tile-left" aria-label="Warm, renovated living room"></div>
+      <div class="photo-tile tile-top" aria-label="Renovated home exterior"></div>
+      <div class="photo-tile tile-right" aria-label="Bright, renovated kitchen"></div>
+      <div class="photo-tile tile-lower-left" aria-label="Calm bedroom interior"></div>
+      <div class="photo-tile tile-bottom" aria-label="Modern home interior"></div>
+      <div class="photo-tile tile-lower-right" aria-label="Family enjoying their refreshed home"></div>
+      <div class="hero-copy"><div class="landing-eyebrow"><span></span>THOUGHTFUL RENOVATION STARTS HERE</div><h1>RenovateWise<br><em>plan a home you love.</em></h1><p>Shape a renovation around your home, your budget, and the spaces that matter most to you.</p><button type="button" class="landing-primary" data-open-auth>Sign in <span>→</span></button><a class="landing-learn" href="#approach">Discover the project <span>↓</span></a></div>
+      <div class="hero-note"><span>01 / 03</span><i></i><span>MAKE A PLAN THAT FITS YOUR HOME</span></div>
+    </main>
+    <section class="landing-approach" id="approach"><div><span class="landing-eyebrow">ABOUT RENOVATEWISE</span><h2>More clarity before the first tool comes out.</h2></div><p>RenovateWise is a home renovation budget planner mini project. It turns your home size, available budget, and priorities into a practical starting plan, so you can see where the money could go before work begins.</p><button type="button" class="approach-cta" data-open-auth>Build your renovation plan <span>↗</span></button></section>
+    <section class="landing-features" id="features"><div class="landing-section-heading"><span class="landing-eyebrow">WHAT YOU CAN DO</span><h2>Make the moving parts easier to see.</h2><p>Start with a clear picture of the work, then shape the plan around your home.</p></div><div class="landing-feature-grid"><article><span class="feature-index">01</span><div class="feature-icon">⌂</div><h3>Estimate each space</h3><p>Choose the rooms and renovation work you have in mind. Sample estimates give every selected area a useful starting point.</p></article><article><span class="feature-index">02</span><div class="feature-icon">◎</div><h3>Put priorities first</h3><p>Set a priority for each area and see the budget split, recommendations, and reserve in one view.</p></article><article><span class="feature-index">03</span><div class="feature-icon">↗</div><h3>Adjust as ideas grow</h3><p>Explore what-if changes and add your own spaces, such as a balcony, study, or outdoor area, as your plan develops.</p></article></div></section>
+    <section class="landing-steps" id="steps"><div class="landing-steps-copy"><span class="landing-eyebrow">HOW IT WORKS</span><h2>From rough idea to a considered first plan.</h2><p>Renovations involve choices. This planner gives you a simple place to collect them and compare how they fit your budget.</p><button type="button" class="landing-primary" data-open-auth>Plan your project <span>→</span></button></div><ol><li><span>01</span><div><h3>Tell us about your home</h3><p>Choose a home type, floor area, and total budget.</p></div></li><li><span>02</span><div><h3>Select the work</h3><p>Pick renovation areas, set priorities, or add a custom place.</p></div></li><li><span>03</span><div><h3>Shape and save your plan</h3><p>Review the allocation, test changes, then return to your saved plan later.</p></div></li></ol></section>
+    <section class="landing-end"><span class="landing-eyebrow">START WITH WHAT MATTERS TO YOU</span><h2>Your next step can be a simple one.</h2><p>Bring your ideas together and see how they fit.</p><button type="button" class="landing-primary" data-open-auth>Get started <span>→</span></button></section>
+    <footer class="landing-footer"><span>RenovateWise · Plan a home you love.</span><a href="mailto:hello@renovatewise.local">Contact us</a><button type="button" data-open-auth>Sign in</button></footer>
+  </section>
+  <section class="auth-screen hidden" id="authScreen">
+    <div class="auth-card"><a class="brand auth-brand" href="#"><span class="brand-mark">⌂</span><span class="brand-type"><strong>Renovate<span>Wise</span></strong><small>HOME PLANNING, MADE CLEAR</small></span></a>
+      <div class="eyebrow"><span class="eyebrow-line"></span>WELCOME TO RENOVATEWISE</div><h1 id="authTitle">Sign in to your account</h1><p class="auth-subtitle" id="authSubtitle">Choose your workspace and continue planning.</p>
+      <form id="authForm"><label class="field-label" for="authEmail">Email</label><input class="text-input" id="authEmail" type="email" autocomplete="username" required placeholder="you@example.com"><label class="field-label" for="authPassword">Password</label><input class="text-input" id="authPassword" type="password" autocomplete="current-password" required placeholder="At least 8 characters"><div id="authNameWrap" class="hidden"><label class="field-label" for="authName">Your name</label><input class="text-input" id="authName" autocomplete="name" placeholder="Name"></div><div class="form-error" id="authError" role="alert"></div><button class="primary-button auth-submit" type="submit" id="authSubmit">Sign in <span>→</span></button></form>
+      <p class="auth-toggle" id="authToggleWrap">New here? <button type="button" id="authToggle">Create an account</button></p><p class="auth-home"><button type="button" id="backToLanding">← Back to home</button></p>
+    </div>
+  </section>
+  <section class="admin-screen hidden" id="adminScreen"><header class="admin-header"><a class="brand" href="#"><span class="brand-mark">⌂</span><span class="brand-type"><strong>Renovate<span>Wise</span></strong><small>ADMIN WORKSPACE</small></span></a><div><span id="adminWelcome"></span><button class="quiet-button" id="adminSignOut">Sign out</button></div></header><main class="admin-content"><div class="eyebrow"><span class="eyebrow-line"></span>ADMINISTRATION</div><h1>Account overview</h1><p>Review registered users and app activity.</p><div class="admin-stats"><article><small>REGISTERED ACCOUNTS</small><strong id="adminUserCount">0</strong></article><article><small>SAVED RENOVATION PLANS</small><strong id="adminPlanCount">0</strong></article></div><section class="admin-table-card"><h2>Accounts</h2><div class="admin-table" id="adminUsers"></div></section></main></section>
+  <div class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#top" aria-label="RenovateWise home">
+        <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 19.3 20 8l13 11.3v13.2a1.5 1.5 0 0 1-1.5 1.5h-23A1.5 1.5 0 0 1 7 32.5V19.3Z"/><path d="M15 33V22h10v11M5 19.7 20 6l15 13.7"/></svg></span>
+        <span class="brand-type"><strong>Renovate<span>Wise</span></strong><small>HOME PLANNING, MADE CLEAR</small></span>
+      </a>
+      <div class="side-caption">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-section="planner"><span class="nav-icon">◫</span>Budget planner</button>
+        <button class="nav-link" data-section="saved"><span class="nav-icon">▤</span>Saved plans <span class="nav-count" id="planCount">0</span></button>
+        <button class="nav-link" data-section="how"><span class="nav-icon">✳</span>How it works</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="tip-card"><span class="tip-spark">✦</span><p>Small decisions add up.</p><span>Start with your must-haves and let the plan flex around them.</span><button id="startPlanLink" type="button">Build a plan <span>↗</span></button></div>
+        <div class="account-menu-wrap" id="accountMenuWrap"><button class="profile" id="accountButton" type="button" aria-haspopup="menu" aria-expanded="false"><span class="avatar">RW</span><span class="profile-copy"><strong>Local planner</strong><small>Your plans stay on this device</small></span><span class="profile-caret" aria-hidden="true">⌄</span></button><div class="account-dropdown hidden" id="accountDropdown" role="menu"><div class="account-menu-label">SIGNED IN AS</div><div class="account-menu-email" id="accountMenuEmail"></div><button id="signOutButton" type="button" role="menuitem"><span>↪</span> Sign out</button></div></div>
+      </div>
+    </aside>
+
+    <main class="main-area" id="top">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb"><span>Workspace</span><i>/</i><strong id="crumbTitle">Budget planner</strong></div>
+        <div class="top-actions"><span class="local-pill"><span></span>LOCAL PROJECT</span><button class="icon-button" id="helpButton" aria-label="About RenovateWise">?</button><div class="top-avatar">RW</div></div>
+      </header>
+
+      <section class="page-wrap" id="plannerSection">
+        <div class="page-heading">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span>RENOVATION, WITH A PLAN</div><h1>Make room for what <em>matters.</em></h1><p class="intro">Shape a renovation budget around your home, your priorities, and the work you want done.</p></div>
+          <div class="estimate-badge"><span class="badge-dot"></span>Planning estimate <span class="badge-sep">·</span> INR</div>
+        </div>
+
+        <div class="workspace-grid">
+          <section class="form-card card-surface" aria-labelledby="projectDetailsTitle">
+            <div class="card-heading"><div><span class="step-number">01</span><h2 id="projectDetailsTitle">Your home & budget</h2><p>Tell us a little about the space you are refreshing.</p></div><div class="step-status">PROJECT DETAILS</div></div>
+            <form id="planForm">
+              <label class="field-label" for="projectName">Plan name <span class="optional">OPTIONAL</span></label>
+              <input class="text-input" id="projectName" maxlength="80" value="My renovation plan" placeholder="e.g. Our home refresh">
+              <div class="field-row">
+                <div><label class="field-label" for="houseType">Home type</label><div class="select-wrap"><select id="houseType"><option>1BHK</option><option selected>2BHK</option><option>3BHK</option></select><span>⌄</span></div></div>
+                <div><label class="field-label" for="area">Built-up area</label><div class="input-suffix"><input class="text-input" id="area" type="number" min="100" max="10000" value="1000" required><span>sq.ft.</span></div></div>
+              </div>
+              <label class="field-label" for="budget">Total renovation budget</label>
+              <div class="money-field"><span class="rupee">₹</span><input class="text-input" id="budget" type="number" min="10000" max="100000000" step="5000" value="500000" required><span class="money-help">INR</span></div>
+              <div class="budget-hint"><span>↗</span> This is your all-in planning limit. You can change it any time.</div>
+              <div class="section-divider"></div>
+              <div class="subsection-heading"><div><label class="field-label">Choose renovation areas</label><span class="subcopy">Select at least one area. The full budget is recalculated by priority, with 1 highest and 5 lowest.</span></div><span class="selected-count" id="selectedCount">0 selected</span></div>
+              <div class="category-picker" id="categoryPicker"><div class="loading-row">Loading renovation areas…</div></div>
+              <div class="form-footer"><span class="estimate-note"><span class="info-mark">i</span> Sample rates help with early planning.</span><button class="primary-button" type="submit" id="generateButton"><span>Build my budget plan</span><span class="button-arrow">→</span></button></div>
+              <div class="form-error" id="formError" role="alert"></div>
+            </form>
+          </section>
+
+          <aside class="side-column">
+            <section class="sample-card"><div class="sample-art"><div class="sun"></div><div class="house-shape"><div class="roof"></div><div class="house-body"><span class="window w1"></span><span class="window w2"></span><span class="door"></span></div></div><div class="plant plant-a">✦</div><div class="plant plant-b">✦</div></div><div class="sample-copy"><div class="sample-label"><span></span>QUICK START</div><h3>See the planner<br>in action.</h3><p>Load a sample 2BHK project based on the example in your synopsis.</p><button class="sample-button" id="sampleButton" type="button">Try the example <span>↗</span></button><small>Example inputs only · no account needed</small></div></section>
+            <section class="principles-card"><div class="principles-icon">✳</div><div><strong>Built around your priorities</strong><p>Essential work stays protected. Flexible areas contribute first when you shift funds.</p></div><span class="principles-arrow">↗</span></section>
+            <div class="rate-note"><div class="rate-note-icon">i</div><p><strong>Early-stage estimates</strong><br>Rates are sample planning figures and vary by materials, labour, location and site conditions. Get contractor quotations before work begins.</p></div>
+          </aside>
+        </div>
+
+        <section class="plan-section hidden" id="planSection" aria-live="polite">
+          <div class="plan-title-row"><div><div class="eyebrow"><span class="eyebrow-line"></span>YOUR RENOVATION BLUEPRINT</div><h2 id="planTitle">Budget overview</h2><p id="planMeta"></p></div><div class="plan-tools"><button class="quiet-button" id="copyPlanButton" type="button">Copy summary <span>▣</span></button><button class="quiet-button" id="newPlanButton" type="button">＋ New plan</button></div></div>
+          <div class="validation-banner" id="validationBanner"><span class="validation-check">✓</span><span><strong>Budget validated</strong><small>Your allocations and unallocated reserve stay within the total budget.</small></span><span class="validation-label">WITHIN LIMIT</span></div>
+          <div class="summary-grid">
+            <article class="summary-card"><div class="summary-label">TOTAL BUDGET <span class="summary-icon icon-budget">₹</span></div><div class="summary-value" id="totalBudget">₹0</div><div class="summary-foot">Your renovation limit</div><div class="summary-line"></div></article>
+            <article class="summary-card"><div class="summary-label">PLANNED ALLOCATION <span class="summary-icon icon-plan">↗</span></div><div class="summary-value" id="plannedAmount">₹0</div><div class="summary-foot"><span class="green-text" id="plannedPercent">0%</span> of your budget</div><div class="summary-line line-green"></div></article>
+            <article class="summary-card"><div class="summary-label">UNALLOCATED RESERVE <span class="summary-icon icon-reserve">✳</span></div><div class="summary-value" id="remainingAmount">₹0</div><div class="summary-foot">Available for later decisions</div><div class="summary-line line-amber"></div></article>
+          </div>
+          <section class="result-card live-budget-card"><div><span class="section-kicker">LIVE BUDGET PLANNER</span><h3>Change the total budget</h3><p>Every area is recalculated immediately. Priority 1 receives more than priority 2, continuing down to priority 5.</p></div><form id="budgetForm"><label for="planBudgetInput">New total budget</label><div class="money-field"><span class="rupee">₹</span><input class="text-input" id="planBudgetInput" type="number" min="10000" max="100000000" step="10000" required></div><button class="primary-button" id="applyBudgetButton" type="submit">Recalculate plan <span>↻</span></button></form><div class="adjust-error" id="budgetError" role="alert"></div></section>
+          <div class="result-grid">
+            <section class="result-card allocation-card"><div class="result-heading"><div><span class="section-kicker">THE BIG PICTURE</span><h3>Where your budget goes</h3></div><span class="result-menu">•••</span></div><div class="chart-layout"><div class="donut-wrap"><div class="donut-chart" id="donutChart"><div class="donut-center"><small>PLANNED</small><strong id="donutTotal">₹0</strong></div></div></div><div class="chart-legend" id="chartLegend"></div></div><div class="chart-foot"><span class="chart-foot-dot"></span><span id="chartFootText">Allocation across selected areas</span></div></section>
+            <section class="result-card priority-card"><div class="result-heading"><div><span class="section-kicker">THE PLAN</span><h3>Area-by-area breakdown</h3></div><span class="sample-estimate-tag">SAMPLE ESTIMATES</span></div><div class="table-labels"><span>RENOVATION AREA</span><span>PRIORITY (1 = HIGHEST)</span><span>ALLOCATED</span><span></span></div><div class="allocation-list" id="allocationList"></div><div class="allocation-foot"><span>Estimate reference</span><span>Based on area × sample category rate</span></div></section>
+          </div>
+          <button class="after-priority-trigger" id="showActiveArea" type="button" aria-expanded="false" aria-controls="activePlanArea"><span class="trigger-plus">＋</span><span><strong>Add another area to this plan</strong><small>Include a balcony, study, utility space, or another place.</small></span><span class="trigger-arrow">↓</span></button>
+          <section class="custom-area-entry active-plan-area hidden" id="activePlanArea" aria-labelledby="planAddAreaTitle"><div class="custom-area-heading"><div><span class="custom-area-spark">✦</span><div><h3 id="planAddAreaTitle">Add a new place</h3><p>Include a room, feature, or outdoor space in this plan.</p></div></div><span class="reserve-chip">Plan budget: <strong id="addAreaBudget">₹0</strong></span></div><form class="custom-area-fields" id="activeAreaForm"><label><span>Area name</span><input class="text-input" id="activeAreaName" maxlength="50" required placeholder="e.g. Balcony or study"></label><label><span>Estimated cost</span><div class="money-field"><span class="rupee">₹</span><input class="text-input" id="activeAreaAmount" type="number" min="100" step="1000" value="25000" required></div></label><label><span>Priority</span><div class="select-wrap"><select id="activeAreaPriority"><option value="1">1 · Highest</option><option value="2">2</option><option value="3" selected>3 · Medium</option><option value="4">4</option><option value="5">5 · Lowest</option></select><span>⌄</span></div></label><button class="custom-add-button" type="submit" id="addActiveArea">＋ Add to plan</button></form><div class="adjust-error" id="addAreaError" role="alert"></div><p class="reserve-help">The estimate helps describe the work. After adding it, the planner recalculates every area’s share from its priority: 1 gets the most and 5 gets the least.</p></section>
+          <section class="reallocation-card result-card"><div class="reallocation-head"><div><span class="section-kicker">MAKE A WHAT-IF CHANGE</span><h3>Adjust an area, rebalance the rest.</h3><p>Raise an allocation and the planner looks to lower-priority, flexible areas first.</p></div><div class="reallocation-icon">↔</div></div><div class="adjustment-form"><label for="adjustCategory">Area to adjust</label><div class="select-wrap"><select id="adjustCategory"></select><span>⌄</span></div><label for="adjustAmount">New allocation</label><div class="money-field compact"><span class="rupee">₹</span><input class="text-input" id="adjustAmount" type="number" min="0" step="1000" value="0"></div><button class="primary-button adjust-button" type="button" id="applyAdjustment">Apply change <span class="button-arrow">→</span></button></div><div class="adjust-error" id="adjustError" role="alert"></div><div class="change-log" id="changeLog"></div></section>
+          <div class="disclaimer-footer"><span>i</span><p>RenovateWise supports early planning. Sample rates and recommendations are indicative only; actual costs depend on your contractor, materials and site.</p><button id="backToTop" type="button">Back to project details ↑</button></div>
+        </section>
+      </section>
+
+      <section class="page-wrap secondary-page hidden" id="savedSection"><div class="page-heading compact-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>YOUR WORKSPACE</div><h1>Your saved <em>plans.</em></h1><p class="intro">Plans created on this device are ready to pick up again.</p></div><button class="primary-button" id="savedNewPlan" type="button">＋ Create a plan</button></div><div class="saved-list" id="savedList"></div></section>
+      <section class="page-wrap secondary-page hidden" id="howSection"><div class="page-heading compact-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>THE METHOD</div><h1>A clearer way to <em>renovate.</em></h1><p class="intro">RenovateWise turns your home details and priorities into a flexible, budget-aware plan.</p></div></div><div class="how-grid"><article><span>01</span><h3>Tell us about your home</h3><p>Set the home type, built-up area, available budget and renovation areas.</p></article><article><span>02</span><h3>Set the priorities</h3><p>Choose a priority from 1 to 5. Priority 1 is most important and receives more of the budget; priority 5 is least important and receives less.</p></article><article><span>03</span><h3>Get a starting plan</h3><p>Sample cost estimates and category priorities shape an initial allocation that stays within the budget.</p></article><article><span>04</span><h3>Explore what-if changes</h3><p>Increase an area and flexible categories with higher-numbered priorities contribute first. Priority 1 areas stay protected longer.</p></article></div><div class="method-note"><span class="info-mark">i</span><p><strong>About the sample rates</strong><br>This project does not include a verified market dataset. Category rates in the app are illustrative sample data for demonstrating the estimation and allocation workflow. Use current local contractor quotations for a real renovation.</p></div></section>
+      <footer class="app-footer"><span>RENOVATEWISE <b>·</b> HOUSE RENOVATION BUDGET OPTIMIZER</span><span>LOCAL DEMO · SAMPLE COST DATA</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
