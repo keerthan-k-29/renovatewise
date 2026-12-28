@@ -8,8 +8,8 @@ RUN ON WINDOWS
 3. Open http://127.0.0.1:8000 if your browser does not open automatically.
 4. Press Ctrl+C in the command window to stop the server.
 
-GITHUB AND HOSTING
-Push this repository to GitHub to store and share the source. GitHub Pages cannot run the Python API, account login, or SQLite-backed plans, so it cannot host the complete application. To run the full app publicly, connect the GitHub repository to a Python web host and set `HOST=0.0.0.0`, `PORT` to the port supplied by the host, `OPEN_BROWSER=0`, and `RENOVATEWISE_DATA_DIR` to persistent storage. The database is deliberately excluded from Git.
+GITHUB AND RENDER
+The complete application runs as a Python web service. Render can deploy it from this repository using the included `render.yaml` blueprint. Render supplies the `PORT` variable; the blueprint binds the server to `0.0.0.0` and disables automatic browser opening. The SQLite database uses the service's local data folder and can reset when a free service restarts. Keep important demo data backed up or attach persistent storage before using this for real records. The database is excluded from Git.
 
 The server uses Python's standard library and SQLite. The landing-page photos and Google fonts load from the internet; system fonts remain available if external fonts cannot load.
 
